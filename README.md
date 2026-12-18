@@ -1,15 +1,12 @@
 # LemonTea
-### Undergraduate Student in Computer Science
 
-* Bachelor's Degree (IoT Engineering) @ Hebei University of Technology
-* Bachelor's Degree (Computer Science) @ Massey University
-* Assistant Lecturer (Intern) @ Tianjin Engineering Technical Institute
+I'm **Xinru Xue (薛新儒)**. I study Internet of Things Engineering at Hebei University of Technology and Computer Science at Massey University. I plan to pursue an MSc in Electrical and Electronic Engineering at The University of Hong Kong from September 2027.
 
----
+I work on AI deployment and inference benchmarking at Digital China and support the computer graphics programming course at Massey University. My interests include embedded AI, intelligent sensing, and efficient inference on edge devices, particularly for affordable assistive technology.
 
-* **Born:** 23rd November, 2005
-* **Email:** lchen1074@gmail.com
-* **Location:** Auckland, New Zealand
+[English CV](file/resume/Xinru_Xue_CV.pdf) · [中文简历](file/resume/Xinru_Xue_CV_Chinese.pdf)
+
+Beijing, China / Auckland, New Zealand
 
 <p>
   <a href="https://x.com/ChenLia25855005"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=flat&logo=twitter&logoColor=white" alt="Twitter"/></a>
@@ -22,11 +19,17 @@
 
 ## 🎓 Education
 
+* **The University of Hong Kong (HKU)**
+    * *Sep 2027 – Dec 2028*
+    * **MSc in Electrical and Electronic Engineering**
+    * Planned coursework includes digital signal processing, integrated circuit systems design, digital system design techniques, high-performance computer architecture, and digital communications.
+
 * **Hebei University of Technology (HEBUT)**
-    * *2023 – Present*
+    * *Aug 2023 – Jul 2027*
     * **B.Eng. in Internet of Things Engineering**
     * Ranked **A++ (1st in China)** in the 2025 China University Rankings for Internet of Things Engineering (Research-oriented) by the Alumni Association. [View Source](https://mp.weixin.qq.com/s/RLS0oxcilWGFw9s0cD6RoA)
-    * **Score:** **GPA 3.9** (4.0 Scale), Average grade of **90+** in major courses, **Top 15%** in Major
+    * **Weighted average 88.37/100**, **GPA 3.87/4.0** (WES scale), and **top 15%** of the cohort.
+    * Earned **100/100** in Engineering Mathematics Analysis I and College Physics, and **98/100** in Algorithms and Data Structures and Object-Oriented Programming.
     * **Coursework:**
         * Active in student organizations, cultural exchange, and academic activities
         * Key Courses: Computer Networks, Operating Systems
@@ -35,62 +38,52 @@
 
 
 * **Massey University, New Zealand**
-    * *2023 - Present (Exchange / Dual-degree)*
-    * **BInfSc. in Computer Science**
-    * Ranked **#230 in the world (QS 2026)**, and **3rd in New Zealand**. [View Source](https://www.topuniversities.com/universities/massey-university)
-    * **Score:** **GPA 4.0** (4.0 Scale)
+    * *Feb 2024 – Jul 2027 (dual degree)*
+    * **Bachelor of Information Sciences in Computer Science**
+    * Ranked **#215 in the world (QS 2027)**, and **3rd in New Zealand**. [View Source](https://www.topuniversities.com/universities/massey-university)
+    * **GPA 3.86/4.0** (WES scale estimate). Massey rated my academic progress as **Excelling** in all six completed semesters.
+    * Earned **A+** in Algorithms and Data Structures, Object-Oriented Programming, Computer Science and Programming, and Games Programming.
     * **Coursework:**
         * Software Engineering Design and Construction
         * Web Deployment, Java Programming
         * Coursework: OOP, Data Structures, Cloud Computing, AI Deployment
-        * GPA: 8.75 and All Years Excelling
 
 ---
 
 ## 💼 Work Experience
-* **Role: Technical Co-founder (Part-time)** | *Tianjin Nansu Technology Co., Ltd.*
-    * *Feb 2021 – Present (Part-time, Hybrid)*
-    * Designed and implemented enterprise network infrastructure, enabling simultaneous multi-user operations and warehouse management.
-    * Assembled and maintained in-house machinery, ensuring smooth production and operational processes.
-    * Procured, assembled, and maintained Ethereum mining equipment for optimal performance.
-    * Contributed to 3D game modeling and developed demos using Unreal Engine 4.
-    * Participated in early-stage technical planning and project execution as a founding team member.
 
+### Current roles
 
-* **Role: CS Assistant Lecturer (Part-time)** | *Tianjin Engineering Technical Institute*
-    * *Sep 2025 – Present (Part-time, Hybrid)*
-    * Deliver lectures and lead lab sessions for the '**C Programming**' course.
-    * Grade assignments and programming projects, providing constructive feedback.
-    * Assist the primary lecturer with curriculum preparation and conduct Q&A sessions.
+* **Field Applications Engineering Intern at Digital China** (Nov 2026 – Present)
+    * Support customer AI deployments and build Python tools for batch inference and output validation.
+    * Benchmark inference accuracy, latency, throughput, and resource use, and troubleshoot Linux runtime issues.
 
+* **Teaching Assistant at Massey University** (Sep 2026 – Present)
+    * Grade assignments and answer student questions for 159.235 Programming for Computer Graphics.
 
-* **Role: Operations & Maintenance (Intern)** | *CNPC Dagang Oilfield Digital Technology Co.*
-    * *Jul 2025 – Aug 2025 (Full-time, On-site)*
-    * Maintained oilfield digital systems and platforms.
-    * Gained experience in large-scale system monitoring and IT support.
-    * Collaborated with senior engineers on system optimization tasks.
+* **Technical Co-founder (part-time) at Tianjin Nansu Technology Co., Ltd.** (Feb 2021 – Present)
+    * Oversee production equipment, diagnose faults, improve preventive maintenance, and support operator training.
+    * Designed enterprise networks and diskless workstations, assembled hardware and Ethereum mining equipment, and helped develop 3D prototypes in Unreal Engine 4.
 
+### Previous roles
 
-* **Role: CS Assistant Lecturer (Part-time)** | *Tianjin Engineering Technical Institute*
-    * *Feb 2025 – Jul 2025 (Part-time, Hybrid)*
-    * Delivered lectures and led lab sessions for the '**C Programming**' course.
-    * Graded student assignments and projects with academic feedback.
-    * Assisted the primary lecturer with course material preparation and Q&A sessions.
+* **AI Trainer (part-time) at Ronghui (Tianjin) Intelligent Technology Co., Ltd.** (Nov 2026)
+    * Annotated datasets for ByteDance's Dola product in international markets.
 
+* **Electrical Design Intern at China Petroleum Pipeline Engineering Corporation (CPPE)** (Jan 2026 – Feb 2026)
+    * Supported power distribution design, CAD/EPLAN drawings, and project documentation at the Tianjin branch.
 
-* **Role: Operations & Maintenance (Intern)** | *Bohai Drilling Engineering Co., Ltd.*
-    * *Jul 2024 – Aug 2024 (Full-time, On-site)*
-    * Assisted in daily system operation and troubleshooting.
-    * Gained practical experience with industrial data monitoring and fault handling.
+* **Operations & Maintenance Engineer at CNPC Dagang Oilfield Digital Technology Co.** (Jul 2025 – Aug 2025)
+    * Maintained oilfield digital systems and supported large-scale monitoring, IT operations, and system optimisation.
 
+* **Teaching Assistant (part-time) at Tianjin Engineering Technical Institute** (Feb 2025 – Jan 2026)
+    * Supported programming classes, graded assignments, answered questions online, and helped instructors revise course materials.
 
-* **Role: Assistant (Intern)** | *China Petroleum Engineering Co., Ltd. · Internship*
-    * *Jan 2024 – Feb 2024 (Full-Time, On-site)*
-    * Served as an IoT Project Assistant at the Tianjin Design Institute, Beijing Project Management Branch.
-    * Assisted engineers in sensor connection and device debugging.
-    * Learned to use C programming for hardware control and data collection.
-    * Supported preparation and testing of IoT project demos.
-    * Gained hands-on experience with embedded systems and IoT applications.
+* **Operations, Maintenance & Development Engineer at CNPC Bohai Drilling Engineering** (Jul 2024 – Aug 2024)
+    * Supported industrial data monitoring and troubleshooting. Helped maintain an onboard system that detected driver distraction and fatigue.
+
+* **IoT Project Assistant at China Petroleum Pipeline Engineering Corporation (CPPE)** (Jan 2024 – Feb 2024)
+    * Helped connect sensors, debug devices, and prepare IoT demonstrations. Used C for hardware control and data collection.
 
 ---
 
@@ -192,6 +185,8 @@
 
 ## 🛠️ Tech Stack
 
+I use C/C++ with Arduino and ESP-IDF for ESP32 firmware, and Python on Linux for model deployment, batch inference, and performance benchmarking.
+
 **Languages & Tools:**
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white)
@@ -206,16 +201,22 @@
 
 ## 🚀 Projects & Learning
 
+* **ESP32-S3 Human Activity Recognition** (team lead, Jun 2025 – Present)
+    * Designed a low-power system that combines readings from an accelerometer, a speed sensor, and a gyroscope. Implemented the recognition algorithms and considered how sampling frequency affects response time and power use.
+
+* **YOLOv5 Visual Obstacle Avoidance** (individual project, Jun 2025 – Present)
+    * Built an affordable navigation aid prototype for people with visual impairments. An ESP32 with a time-of-flight sensor triggers a lightweight detector running on an Amlogic A311D, and the prototype issues spoken warnings.
+
 * 📚 [Library Management System](#) — **Java OOP Course Project**
     * Implemented using **encapsulation, inheritance, and polymorphism**
     * Applied **collections, exception handling, and file I/O**
     * Features: manage books/journals/movies, borrowing & returning, searching, sorting, and user rating
     * Strengthened understanding of **software design, layered architecture, and extensibility**
 
-* 🌐 [Personal Portfolio Website](#) — **Web Design & Development**
+* 🌐 [Personal Portfolio Website source](index.html) — **Web Design & Development**
     * Built using **HTML, CSS, JavaScript**, and **Bootstrap**
     * Implemented responsive design for multiple devices
-    * Included interactive sections: projects showcase, skills, and contact form
+    * Includes project, skills, and contact pages
     * Learned front-end layout, user experience (UX), and basic web deployment
 
 * 🏗️ [Software Engineering & Architecture Study](#)
@@ -228,7 +229,7 @@
     * Built reusable modules for **lists, stacks, queues, trees, and graphs** in C/Java
     * Improved proficiency in **algorithm analysis, optimization, and code reusability**
 
-* 📝 [CS Notes](#) — **Computer Science Fundamentals**
+* 📝 [CS Notes](https://github.com/LemonnnnTea/CS-Notes) — **Computer Science Fundamentals**
     * Operating Systems: processes/threads, scheduling, synchronization, deadlock
     * Computer Networks: TCP/IP, routing, HTTP/HTTPS, socket programming
     * IoT basics: sensors, edge computing, cloud deployment models
@@ -275,8 +276,8 @@
 
 ## 📫 Contact Me
 
-* ✉️ Email: lchen1074@gmail.com
-* 💼 LinkedIn: https://www.linkedin.com/in/xxr1/
+* ✉️ [Email](mailto:2465442646@qq.com)
+* 💼 [LinkedIn](https://www.linkedin.com/in/xxr1/)
 
 ---
 
