@@ -1,71 +1,115 @@
-.h_gallery_item {
-    margin-bottom: 30px;
-    text-align: center;
+.certificates_page .gallery_filter {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 20px;
 }
 
-.g_img_item {
-    position: relative;
-    width: 100%;
-    padding-top: 70%; /* 16:9 ratio */
-    overflow: hidden;
-    background: #f0f0f0;
+.certificates_page .gallery_filter li {
+    margin-right: 0;
 }
 
-.g_img_item img {
-    position: absolute;
-    top: 0;
-    left: 0;
+.certificates_page .gallery_f_inner {
+    margin-bottom: 0;
+}
+
+.certificates_page .h_gallery_item {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 24px;
+    padding: 14px;
+    border: 1px solid #e3e1ee;
+    border-radius: 12px;
+}
+
+.certificates_page .g_img_item {
+    aspect-ratio: 4 / 3;
+    background: #f7f7fc;
+}
+
+.certificates_page .g_img_item::before {
+    display: none;
+}
+
+.certificates_page .g_img_item img {
+    display: block;
     width: 100%;
     height: 100%;
-    object-fit: fill; /* 拉伸铺满，不裁剪 */
+    padding: 8px;
+    object-fit: contain;
 }
 
-.g_item_text {
-    margin-top: 10px;
+.certificates_page .g_item_text {
+    padding-top: 12px;
+}
+
+.certificates_page .g_item_text h4 {
+    margin: 0 0 6px;
+    font-size: 1.05rem;
+    line-height: 1.35;
 }
 
 .g_item_buttons {
-    margin-top: 10px;
     display: flex;
+    flex-wrap: wrap;
     justify-content: center;
     gap: 10px;
+    padding-top: 12px;
 }
 
-.g_item_buttons .btn-view,
-.g_item_buttons .btn-download {
+.g_item_buttons a {
     padding: 5px 12px;
-    border: none;
-    background-color: #1e88e5;
+    border-radius: 6px;
+    background: #5246aa;
     color: #fff;
-    cursor: pointer;
-    border-radius: 4px;
-    text-decoration: none;
     font-size: 14px;
 }
 
-.g_item_buttons .btn-view:hover,
-.g_item_buttons .btn-download:hover {
-    background-color: #1565c0;
+.g_item_buttons a:hover,
+.g_item_buttons a:focus {
+    background: #403387;
+    color: #fff;
 }
 
-/* Lightbox overlay */
-#lightbox-overlay {
-    position: fixed;
-    top:0; left:0;
-    width:100%;
-    height:100%;
-    background: rgba(0,0,0,0.8);
-    display:none;
-    justify-content: center;
-    align-items: center;
-    z-index: 9999;
+.g_item_buttons a:focus-visible {
+    outline: 2px solid #766dff;
+    outline-offset: 3px;
 }
 
-#lightbox-overlay img {
-    max-width: 90%;
-    max-height: 90%;
+.certificate_preview {
+    width: min(900px, calc(100% - 30px));
+    max-height: calc(100% - 30px);
+    padding: 16px;
+    border: 0;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.certificate_preview::backdrop {
+    background: rgba(18, 16, 31, 0.8);
+}
+
+.certificate_preview form {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 8px;
+}
+
+.certificate_preview button {
+    padding: 5px 12px;
+    border: 1px solid #5246aa;
+    border-radius: 6px;
+    background: #fff;
+    color: #5246aa;
+}
+
+.certificate_preview h2 {
+    margin-bottom: 12px;
+    font-size: 1.1rem;
+}
+
+.certificate_preview img {
+    max-width: 100%;
+    max-height: 72vh;
     object-fit: contain;
-    border: 3px solid #fff;
-    border-radius: 4px;
-    box-shadow: 0 0 20px #000;
 }

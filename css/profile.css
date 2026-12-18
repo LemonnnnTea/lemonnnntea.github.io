@@ -1,4 +1,32 @@
 /* Keep the portrait and biography proportional to the text at each viewport. */
+.header_area .navbar .portfolio_brand {
+  color: #fff;
+  font-weight: 700;
+  letter-spacing: 0.01em;
+}
+
+.header_area .navbar .portfolio_brand:hover,
+.header_area .navbar .portfolio_brand:focus {
+  color: #fff;
+}
+
+.header_area .navbar .nav-link[aria-current] {
+  text-decoration: underline;
+  text-underline-offset: 0.35em;
+}
+
+@media (min-width: 992px) {
+  .header_area:not(.navbar_fixed) .navbar .portfolio_brand,
+  .header_area:not(.navbar_fixed) .navbar .nav > .nav-item > .nav-link {
+    color: #17162b;
+  }
+
+  .projects_page .header_area:not(.navbar_fixed) .navbar .portfolio_brand,
+  .projects_page .header_area:not(.navbar_fixed) .navbar .nav > .nav-item > .nav-link {
+    color: #fff;
+  }
+}
+
 .home_intro {
   min-height: 0;
   margin-bottom: 0;
@@ -97,12 +125,14 @@
   outline-offset: 4px;
 }
 
-.home_intro + .welcome_area {
-  padding-top: 80px;
-}
-
 .profile_portrait {
   margin: 0 auto;
+}
+
+.profile_inner,
+.profile_area + .welcome_area {
+  padding-top: clamp(2.5rem, 6vw, 4.5rem);
+  padding-bottom: clamp(2.5rem, 6vw, 4.5rem);
 }
 
 .profile_inner .personal_text {
@@ -121,6 +151,249 @@
   margin-bottom: 24px;
 }
 
+.bio_content p[id] {
+  scroll-margin-top: 90px;
+}
+
+.banner_area {
+  margin-bottom: 0;
+  padding-top: 120px;
+  background: linear-gradient(105deg, #f0edff, #e7f9ff);
+}
+
+.banner_area .box_1620 {
+  min-height: 0;
+  bottom: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
+}
+
+.banner_area .banner_inner {
+  min-height: 0;
+  padding: 28px 0 36px;
+}
+
+.banner_area .banner_content h1 {
+  color: #222;
+  font-size: clamp(2rem, 5vw, 3rem);
+  line-height: 1.15;
+  margin-bottom: 0.5rem;
+}
+
+.profile_name_secondary {
+  display: inline-block;
+  font-size: 0.55em;
+  color: #55516c;
+}
+
+.profile_actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin-bottom: 24px;
+}
+
+.profile_button,
+.profile_button:focus,
+.profile_button:hover {
+  display: inline-flex;
+  align-items: center;
+  min-height: 42px;
+  padding: 7px 15px;
+  border: 1px solid #5246aa;
+  border-radius: 8px;
+  background: #5246aa;
+  color: #fff;
+  font-weight: 600;
+}
+
+.profile_button_secondary,
+.profile_button_secondary:focus,
+.profile_button_secondary:hover {
+  background: #fff;
+  color: #5246aa;
+}
+
+.profile_button:hover {
+  box-shadow: 0 0 0 2px #dcd7f6;
+}
+
+.portfolio_section {
+  padding: clamp(2.75rem, 7vw, 5rem) 0;
+}
+
+.portfolio_section_tinted {
+  background: #f7f7fc;
+}
+
+.portfolio_heading {
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+  margin-bottom: 1.5rem;
+}
+
+.portfolio_grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.portfolio_grid_three,
+.contact_grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.portfolio_card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: clamp(1.1rem, 3vw, 1.65rem);
+  border: 1px solid #e3e1ee;
+  border-radius: 12px;
+  background: #fff;
+  color: #535164;
+  overflow-wrap: anywhere;
+}
+
+.portfolio_card h2,
+.portfolio_card h3 {
+  margin-bottom: 0.65rem;
+  font-size: clamp(1.15rem, 2.4vw, 1.35rem);
+  line-height: 1.35;
+}
+
+.portfolio_card > :last-child {
+  margin-bottom: 0;
+}
+
+.portfolio_card > .portfolio_link:last-child {
+  margin-top: auto;
+}
+
+.portfolio_summary {
+  display: grid;
+  gap: 0.65rem;
+  padding: 0;
+  list-style: none;
+}
+
+.portfolio_summary strong,
+.portfolio_summary span {
+  display: block;
+}
+
+.portfolio_summary strong {
+  color: #272435;
+}
+
+.portfolio_link,
+.portfolio_link:hover,
+.portfolio_link:focus {
+  color: #4c409b;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.portfolio_link:focus-visible,
+.profile_button:focus-visible,
+.portfolio_footer a:focus-visible {
+  outline: 2px solid #766dff;
+  outline-offset: 4px;
+}
+
+.portfolio_section_link {
+  display: inline-block;
+  margin-top: 1.25rem;
+}
+
+.portfolio_meta {
+  margin-bottom: 0.5rem;
+  color: #57518c;
+  font-weight: 600;
+}
+
+.contact_grid i,
+.skills_grid i {
+  margin-bottom: 0.8rem;
+  font-size: 1.4rem;
+  color: #57518c;
+}
+
+.contact_grid + .profile_actions {
+  margin-top: 1.5rem;
+  margin-bottom: 0;
+}
+
+.project_details {
+  max-width: 860px;
+}
+
+.project_detail {
+  scroll-margin-top: 90px;
+}
+
+.project_detail + .project_detail {
+  margin-top: 1rem;
+}
+
+.project_detail ul {
+  padding-left: 1.25rem;
+}
+
+.project_detail li + li {
+  margin-top: 0.4rem;
+}
+
+.publication_card {
+  display: grid;
+  grid-template-columns: minmax(0, 220px) minmax(0, 1fr);
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.publication_card img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.portfolio_footer {
+  padding: clamp(2.5rem, 6vw, 4rem) 0;
+}
+
+.portfolio_footer_grid {
+  display: grid;
+  grid-template-columns: 1.1fr 1.25fr 0.6fr;
+  gap: 1.5rem 2rem;
+}
+
+.portfolio_footer h2 {
+  margin-bottom: 0.75rem;
+  color: #fff;
+  font-size: 1.1rem;
+}
+
+.portfolio_footer p,
+.portfolio_footer a {
+  color: #c5c4ce;
+}
+
+.portfolio_footer p {
+  max-width: 34ch;
+  margin-bottom: 0;
+}
+
+.portfolio_footer li + li {
+  margin-top: 0.25rem;
+}
+
+.portfolio_footer a:hover,
+.portfolio_footer a:focus {
+  color: #fff;
+  text-decoration: underline;
+}
+
 @media (max-width: 1199px) {
   .home_intro .box_1620 {
     padding: 40px;
@@ -137,6 +410,10 @@
 }
 
 @media (max-width: 991px) {
+  .banner_area {
+    padding-top: 70px;
+  }
+
   .home_intro {
     padding-top: 110px;
   }
@@ -156,6 +433,10 @@
   .profile_inner .personal_text {
     padding-left: 0;
   }
+
+  .portfolio_grid_three {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 @media (max-width: 767px) {
@@ -171,11 +452,12 @@
   .home_intro .banner_content .media {
     flex-direction: column;
     align-items: stretch;
+    gap: 20px;
   }
 
   .home_intro .banner_inner .banner_content .media .home_portrait {
     flex: 0 0 auto;
-    width: 260px;
+    width: 210px;
     max-width: 100%;
     margin: 0 auto;
   }
@@ -189,11 +471,25 @@
     display: block;
   }
 
-  .home_intro + .welcome_area {
-    padding-top: 56px;
-  }
-
   .profile_portrait {
     max-width: 280px;
+    margin-bottom: 24px;
+  }
+
+  .portfolio_grid,
+  .publication_card {
+    grid-template-columns: 1fr;
+  }
+
+  .publication_card img {
+    width: min(100%, 220px);
+  }
+
+  .portfolio_footer_grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .portfolio_footer_grid > :first-child {
+    grid-column: 1 / -1;
   }
 }

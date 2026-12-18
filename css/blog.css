@@ -12,10 +12,10 @@
   background-size: cover;
 }
 
-.projects_page .blog_banner .banner_inner .blog_b_text h2 {
-  font-size: 44px;
+.projects_page .blog_banner .banner_inner .blog_b_text h1 {
+  color: #fff;
+  font-size: clamp(2rem, 5vw, 2.75rem);
   line-height: 1.2;
-  text-transform: none;
 }
 
 .projects_page .blog_area {
@@ -126,10 +126,6 @@
     padding: 120px 0 56px;
   }
 
-  .projects_page .blog_banner .banner_inner .blog_b_text h2 {
-    font-size: 32px;
-  }
-
   .projects_page .blog_categorie_area {
     padding-top: 48px;
     padding-bottom: 48px;
@@ -137,6 +133,7 @@
 
   .projects_page .blog_info {
     padding-top: 0;
+    text-align: left !important;
   }
 
   .projects_page .blog_info .post_tag {

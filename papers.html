@@ -5,7 +5,7 @@
         <meta charset="utf-8">
         <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
         <link rel="icon" href="img/favicon.png" type="image/png">
-        <title>MeetMe Personal</title>
+        <title>Publications | Xinru Xue</title>
         <!-- Bootstrap CSS -->
         <link rel="stylesheet" href="css/bootstrap.css">
         <link rel="stylesheet" href="vendors/linericon/style.css">
@@ -19,6 +19,7 @@
         <!-- main css -->
         <link rel="stylesheet" href="css/style.css">
         <link rel="stylesheet" href="css/responsive.css">
+        <link rel="stylesheet" href="css/profile.css">
     </head>
     <body>
         
@@ -28,7 +29,7 @@
                 <nav class="navbar navbar-expand-lg navbar-light">
                     <div class="container box_1620">
                         <!-- Brand and toggle get grouped for better mobile display -->
-                        <a class="navbar-brand logo_h" href="index.html"><img src="img/logo.png" alt=""></a>
+                        <a class="navbar-brand logo_h portfolio_brand" href="index.html">Xinru Xue</a>
                         <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
                             <span class="icon-bar"></span>
                             <span class="icon-bar"></span>
@@ -37,24 +38,24 @@
                         <!-- Collect the nav links, forms, and other content for toggling -->
                         <div class="collapse navbar-collapse offset" id="navbarSupportedContent">
                             <ul class="nav navbar-nav menu_nav ml-auto">
-                                <li class="nav-item active"><a class="nav-link" href="index.html">Home</a></li>
+                                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
                                 <li class="nav-item"><a class="nav-link" href="about-us.html">About</a></li>
                                 <li class="nav-item submenu dropdown">
                                     <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Background</a>
                                     <ul class="dropdown-menu">
-                                        <li class="nav-item"><a class="nav-link" href="education.html">Educations</a></li>
-                                        <li class="nav-item"><a class="nav-link" href="experience.html">Experiences</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="education.html">Education</a></li>
+                                        <li class="nav-item"><a class="nav-link" href="experience.html">Experience</a></li>
                                     </ul>
                                 </li>
                                 <li class="nav-item submenu dropdown">
                                     <a href="#" class="nav-link dropdown-toggle" data-toggle="dropdown" role="button" aria-haspopup="true" aria-expanded="false">Academic</a>
                                     <ul class="dropdown-menu">
-                                        <li class="nav-item"><a class="nav-link" href="papers.html">Paper</a></li>
+                                        <li class="nav-item active"><a class="nav-link" href="papers.html" aria-current="page">Publications</a></li>
                                         <li class="nav-item"><a class="nav-link" href="qualifications.html">Qualifications</a></li>
                                     </ul>
                                 </li>
                                 <li class="nav-item"><a class="nav-link" href="skills.html">Skills</a></li>
-                                <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                                <li class="nav-item"><a class="nav-link" href="blog.html">Projects</a></li>
 
                                 <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
                             </ul>
@@ -71,10 +72,10 @@
 				<div class="banner_inner d-flex align-items-center">
 					<div class="container">
 						<div class="banner_content text-center">
-							<h2>Papers</h2>
+							<h1>Publications</h1>
 							<div class="page_link">
 								<a href="index.html">Home</a>
-								<a href="papers.html">Papers</a>
+								<a href="papers.html">Publications</a>
 							</div>
 						</div>
 					</div>
@@ -83,90 +84,46 @@
         </section>
         <!--================End Home Banner Area =================-->
         
-        <!--================Home Gallery Area =================-->
-				<section class="home_gallery_area p_120">
-					<div class="container">
-						<div class="main_title">
-							<h2>Latest Publications/Projects</h2>
-						</div>
-						<div class="isotope_fillter">
-							<ul class="gallery_filter list">
-								<li class="active" data-filter="*"><a href="#">All</a></li>
-								<li data-filter=".sw"><a href="#">Software</a></li>
-								<li data-filter=".hw"><a href="#">Hardware</a></li>
-								<li data-filter=".ml"><a href="#">Machine Learning</a></li>
-								<li data-filter=".ss"><a href="#">Social Science</a></li>
-							</ul>
-						</div>
-					</div>
-
-					<div class="container">
-						<div class="gallery_f_inner row imageGallery1">
-							<div class="col-lg-4 col-md-4 col-sm-6 ss">
-								<div class="h_gallery_item">
-									<div class="g_img_item">
-										<img class="img-fluid" src="img/paper/QingToMinPE.jpg" alt="">
-										<a class="light" href="img/paper/QingToMinPE.jpg"><img src="img/gallery/icon.png" alt=""></a>
-									</div>
-									<div class="g_item_text">
-										<h4>The Political Economy of a Fragmented State: China from Late Qing to the Beiyang Era</h4>
-										<p>International Journal of Arts and Social Science, Volume 8 Issue 10 </p>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-        		<div class="more_btn">
-        			<a class="main_btn" href="#">Load More Items</a>
-        		</div>
+        <section class="portfolio_section" aria-label="Publications">
+            <div class="container">
+                <article class="portfolio_card publication_card">
+                    <img src="img/paper/QingToMinPE.jpg" alt="Title page of the published paper">
+                    <div>
+                        <h2>The Political Economy of a Fragmented State: China from Late Qing to the Beiyang Era</h2>
+                        <p>International Journal of Arts and Social Science, Volume 8, Issue 10.</p>
+                        <a class="profile_button" href="file/paper/The%20Political%20Economy%20of%20a%20Fragmented%20State%20China%20from%20Late%20Qing%20to%20the%20Beiyang%20Era.pdf">Read the paper (PDF)</a>
+                    </div>
+                </article>
+            </div>
         </section>
-        <!--================End Home Gallery Area =================-->
 
         <!--================Footer Area =================-->
-				<footer class="footer_area p_120">
-					<div class="container">
-						<div class="row footer_inner">
-							<div class="col-lg-5 col-sm-6">
-								<aside class="f_widget ab_widget">
-									<div class="f_title">
-										<h3>About My Work</h3>
-									</div>
-									<p>I’m a Computer Science student at Massey University, passionate about IoT systems, embedded design, and AI integration.
-										This site showcases my academic projects and personal experiments.</p>
-								</aside>
-							</div>
-							<div class="col-lg-5 col-sm-6">
-								<aside class="f_widget news_widget">
-									<div class="f_title">
-										<h3>Latest Projects</h3>
-									</div>
-									<p>Check out my recent works in AI, IoT, and full-stack development.</p>
-									<div id="mc_embed_signup">
-										<ul class = "list">
-											<li><a href="#">ESP32 Micropython Interpreter</a></li>
-											<li><a href="#">ESP32 Game Collections</a></li>
-											<li><a href="#">Check full-list of my project</a></li>
-										</ul>
-									</div>
-								</aside>
-							</div>
-							<div class="col-lg-2">
-								<aside class="f_widget social_widget">
-									<div class="f_title">
-										<h3>Follow Me</h3>
-									</div>
-									<p>Let us be social</p>
-									<ul class="list">
-										<li><a href="#"><i class="fa fa-facebook"></i></a></li>
-										<li><a href="#"><i class="fa fa-twitter"></i></a></li>
-										<li><a href="#"><i class="fa fa-linkedin"></i></a></li>
-										<li><a href="#"><i class="fa fa-github"></i></a></li>
-									</ul>
-								</aside>
-							</div>
-						</div>
-					</div>
-				</footer>
+        <footer class="footer_area portfolio_footer">
+            <div class="container">
+                <div class="portfolio_footer_grid">
+                    <div>
+                        <h2>Xinru Xue</h2>
+                        <p>Computer science and IoT engineering, with a focus on embedded systems and edge AI.</p>
+                    </div>
+                    <div>
+                        <h2>Projects</h2>
+                        <ul class="list">
+                            <li><a href="single-blog.html#activity-recognition">ESP32-S3 Human Activity Recognition</a></li>
+                            <li><a href="single-blog.html#visual-obstacle-avoidance">YOLOv5 Visual Obstacle Avoidance</a></li>
+                            <li><a href="blog.html">All projects and notes</a></li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h2>Connect</h2>
+                        <ul class="list">
+                            <li><a href="contact.html">Contact details</a></li>
+                            <li><a href="https://www.linkedin.com/in/xxr1/">LinkedIn</a></li>
+                            <li><a href="https://github.com/LemonnnnTea">GitHub</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </footer>
         <!--================End Footer Area =================-->
         
         

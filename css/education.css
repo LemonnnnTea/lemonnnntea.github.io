@@ -1,10 +1,19 @@
 .education_section {
     background: #fff;
-    padding: 80px 0;
+    padding: clamp(2.75rem, 7vw, 5rem) 0;
+}
+
+.education_section + .education_section {
+    border-top: 1px solid #e3e1ee;
+}
+
+.education_section .section_title {
+    max-width: 860px;
+    margin: 0 auto 1.5rem;
 }
 
 .section_title h2 {
-    font-size: 32px;
+    font-size: clamp(1.6rem, 3vw, 2rem);
     font-weight: 700;
     color: #222;
 }
@@ -15,34 +24,37 @@
 }
 
 .edu_timeline {
-    position: relative;
-    margin: 50px auto;
-    padding-left: 40px;
-    border-left: 3px solid #007bff;
-    max-width: 800px;
+    display: grid;
+    gap: 1rem;
+    max-width: 860px;
+    margin: 0 auto;
+    padding-left: 1.4rem;
+    border-left: 2px solid #dbd6f5;
 }
 
 .edu_item {
     position: relative;
-    margin-bottom: 40px;
-    padding-left: 20px;
+    padding: clamp(1rem, 3vw, 1.5rem);
+    border: 1px solid #e3e1ee;
+    border-radius: 12px;
 }
 
 .edu_item::before {
     content: '';
     position: absolute;
-    left: -11px;
-    top: 8px;
-    width: 18px;
-    height: 18px;
-    background: #007bff;
+    left: calc(-1.4rem - 7px);
+    top: 1.4rem;
+    width: 10px;
+    height: 10px;
+    background: #6859be;
     border-radius: 50%;
-    box-shadow: 0 0 0 4px #e9f3ff;
+    box-shadow: 0 0 0 3px #fff;
 }
 
 .edu_year {
+    display: block;
     font-size: 14px;
-    color: #007bff;
+    color: #57518c;
     font-weight: 600;
     margin-bottom: 6px;
 }
@@ -52,13 +64,15 @@
     font-weight: 600;
     color: #222;
     margin-bottom: 4px;
+    line-height: 1.35;
 }
 
 .edu_details h4 {
     font-size: 18px;
     color: #555;
     font-weight: 500;
-    margin-bottom: 6px;
+    margin-bottom: 0.65rem;
+    line-height: 1.4;
 }
 
 .edu_details h5 {
@@ -72,6 +86,29 @@
     font-size: 15px;
     color: #555;
     line-height: 1.6;
+}
+
+.edu_details ul {
+    padding-left: 1.25rem;
+}
+
+.edu_details li + li {
+    margin-top: 0.35rem;
+}
+
+.edu_details > :last-child {
+    margin-bottom: 0;
+}
+
+@media (max-width: 575px) {
+    .edu_timeline {
+        padding-left: 0;
+        border-left: 0;
+    }
+
+    .edu_item::before {
+        display: none;
+    }
 }
 
 
